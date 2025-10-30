@@ -1,0 +1,17 @@
+/**
+ * @defgroup template_engine Template Engine
+ * @brief An overarching group that contains all of the Template Engine modules.
+ *
+ * @details The Template Engine API is divided into several modules.
+ * Each module is described in detail in the following groups.
+ *
+ * @link core Core @endlink\n
+ * @link platform Platform @endlink\n
+ * @link rendering Rendering @endlink\n
+ * @link input Input @endlink\n
+ * @link math Math @endlink\n
+ * @link physics Physics @endlink\n
+ * @link sound Sound @endlink\n
+ * @link ui User Interface @endlink\n
+ * @link util Utilities @endlink\n
+ */

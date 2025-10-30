@@ -1,0 +1,29 @@
+# GITIGNORE
+
+# Ignore logs
+output/Debug/gamedata/configs/logs/*
+output/Debug/gamedata/configs/logs/*
+
+output/Release/gamedata/configs/logs/*
+output/Release/gamedata/configs/logs/*
+
+# Ignore libraries
+output/Debug/lib/*
+output/Release/lib/*
+
+# Ignore binaries
+output/Debug/bin/*
+output/Release/bin/*
+
+# Ignore executables
+output/Debug/*
+!output/Debug/*/
+!output/Debug/*.png
+
+output/Release/*
+!output/Release/*/
+!output/Release/*.png
+
+# Ignore doxygen documentation
+Doxygen/html/*
+Doxygen/latex/*

@@ -1,0 +1,9 @@
+/**
+ * @defgroup physics Physics
+ * @ingroup template_engine
+ * @brief Physics related functions
+ *
+ * @details This module contains functions related to physics management.
+ *
+ * @note This module is not implemented yet, as the template engine is still in development.
+ */

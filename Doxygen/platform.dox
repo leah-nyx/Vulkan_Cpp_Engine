@@ -1,0 +1,41 @@
+/**
+ * @defgroup platform Platform
+ * @ingroup template_engine
+ * @brief Potentially platform-specific functions.
+ *
+ * @details This module contains functions that are potentially platform-specific.
+ * This includes window management, filesystem access, and the entry point.
+ * The code in this module is currently not platform-specific, but it may be in the future.
+ * If it does, the game code will not need to be changed, as the platform-specific code will be conditionally compiled and loaded.
+ *
+ * @defgroup window Window
+ * @ingroup platform
+ * @brief Window management.
+ *
+ * @details This module contains functions for creating and managing windows.
+ * The code in this module is currently not platform-specific due to the use of SDL2, but it may be in the future.
+ * If it does, the game code will not need to be changed, as the platform-specific code will be conditionally compiled and loaded.
+ *
+ * @defgroup sdl_window SDL Window
+ * @ingroup window
+ * @brief SDL window management.
+ *
+ * @details This module contains the SDL implementation of the window virtual class.
+ * This module will never be platform specific, as SDL2 is cross-platform.
+ *
+ * @defgroup filesystem Filesystem
+ * @ingroup platform
+ * @brief Filesystem access.
+ *
+ * @details This module contains functions for accessing the filesystem.
+ * The code in this module is currently not platform-specific, and it is unlikely to be in the future.
+ * However, it is possible that the code will be changed to use a different filesystem API.
+ * If it does, the game code will not need to be changed, as the platform-specific code will be conditionally compiled and loaded.
+ *
+ * @defgroup entry_point Entry Point
+ * @ingroup platform
+ * @brief Entry point.
+ *
+ * @details This module contains the entry point for the game.
+ * The code in this module is currently not platform-specific, but it may be in the future, in which case the different implementations will be conditionally compiled.
+ */

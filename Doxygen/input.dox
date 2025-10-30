@@ -1,0 +1,52 @@
+/**
+ * @defgroup input Input
+ * @ingroup template_engine
+ * @brief Input functions
+ *
+ * @details This module contains all the required functions to handle input.
+ *
+ * @defgroup input_actions Input Actions
+ * @ingroup input
+ * @brief Actions that can be bound to input
+ *
+ * @details This module contains your actions, which can be bound to input and executed in your code.
+ * It provides enums and maps representing the actions to allow for easy keybind loading and saving.
+ *
+ * @defgroup input_types Input Types
+ * @ingroup input
+ * @brief Various types used by the input module
+ *
+ * @details This module contains various structs and enums used by the input module to represent inputs and convert between strings and enum values.
+ *
+ * @defgroup keybinding Keybinding
+ * @ingroup input
+ * @brief Class to manage individual keybinds
+ *
+ * @details This module contains the KeyBinding class, which is used to represent individual keybinds.
+ * It provides functions to add and remove keys from the keybind, as well as functions to check if the keybind is pressed.
+ * This module is wrapped in the Action class, and should not need to be used directly.
+ *
+ * @defgroup action Action
+ * @ingroup input
+ * @brief Class to manage individual actions
+ *
+ * @details This module contains the Action class, which is used to represent individual actions.
+ * It provides functions to add and remove binds from the action, as well as functions to check if the action is active.
+ * This module is wrapped in the InputManager class, and should not need to be used directly.
+ *
+ * @defgroup input_manager Input Manager
+ * @ingroup input
+ * @brief Class to manage input
+ *
+ * @details This module contains the InputManager virtual class, which is used to manage input.
+ * It provides functions to add and remove actions, load and save keybinds, register input, and check if actions are active.
+ *
+ * @defgroup game_input_manager Game Input Manager
+ * @ingroup input_manager
+ * @brief Concrete implementation of InputManager
+ *
+ * @details This module contains the GameInputManager class, which is used to manage input.
+ * This module implements the virtal functions of InputManager, and should be used to manage input in your game.
+ * It provides functions to add and remove actions, load and save keybinds, register input, and check if actions are active.
+ */
+ 

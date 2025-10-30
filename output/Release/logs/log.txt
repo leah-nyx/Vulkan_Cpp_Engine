@@ -1,0 +1,100 @@
+[05-06-23 22:17:37.497] [source logger.h] [function initLogger] [line 39] [info] Logger initalized
+[05-06-23 22:17:37.497] [source entry_point.h] [function SDL_main] [line 26] [info] Creating game
+[05-06-23 22:17:37.497] [source game.cpp] [function Game] [line 13] [info] Initializing services
+[05-06-23 22:17:37.497] [source game.cpp] [function initializeServices] [line 55] [info] Providing window
+[05-06-23 22:17:37.497] [source service_locator.h] [function Provide] [line 26] [info] _window nullptr check complete
+[05-06-23 22:17:37.497] [source game.cpp] [function initializeServices] [line 59] [info] Opening window
+[05-06-23 22:17:37.702] [source sdl_window.cpp] [function OpenWindow] [line 16] [info] Creating window: 800 600  Template Game
+[05-06-23 22:17:37.722] [source sdl_window.cpp] [function OpenWindow] [line 25] [info] SDL_CreateWindow returned 2564399346944
+[05-06-23 22:17:37.722] [source game.cpp] [function initializeServices] [line 67] [info] Initializing input system
+[05-06-23 22:17:37.722] [source input_manager.cpp] [function InputManager] [line 15] [info] Initializing input manager
+[05-06-23 22:17:37.722] [source keybind.cpp] [function Action] [line 151] [info] Initializing action pitch_up
+[05-06-23 22:17:37.722] [source keybind.cpp] [function NewBind] [line 254] [info] Adding bind 0 to action pitch_up
+[05-06-23 22:17:37.722] [source keybind.cpp] [function NewBind] [line 254] [info] Adding bind 1 to action pitch_up
+[05-06-23 22:17:37.722] [source input_manager.cpp] [function loadKeybinds] [line 425] [info] Keybinds file 0 loaded successfully
+[05-06-23 22:17:37.722] [source service_locator.h] [function Provide] [line 49] [info] _inputManager nullptr check complete
+[05-06-23 22:17:37.722] [source game.cpp] [function initializeServices] [line 71] [info] Initializing renderer settings
+[05-06-23 22:17:37.722] [source game.cpp] [function initializeServices] [line 77] [info] Initializing renderer
+[05-06-23 22:17:37.722] [source service_locator.h] [function Provide] [line 37] [info] _renderer nullptr check complete. Initializing renderer
+[05-06-23 22:17:37.722] [source vulkan_renderer.cpp] [function Init] [line 16] [info] Copying renderer settings
+[05-06-23 22:17:37.722] [source vulkan_renderer.cpp] [function Init] [line 17] [info] Application name: Template Game
+[05-06-23 22:17:37.722] [source vulkan_renderer.cpp] [function Init] [line 20] [info] Initializing core Vulkan
+[05-06-23 22:17:37.722] [source vulkan_renderer.cpp] [function initCore] [line 178] [info] Initializing Vulkan instance
+[05-06-23 22:17:37.807] [source vulkan_renderer.cpp] [function initCore] [line 189] [info] Assigning _instance and _debug_messenger
+[05-06-23 22:17:37.807] [source vulkan_renderer.cpp] [function initCore] [line 194] [info] Requesting Vulkan surface
+[05-06-23 22:17:37.807] [source vulkan_renderer.cpp] [function initCore] [line 195] [info] Casting surfaceArgs
+[05-06-23 22:17:37.807] [source vulkan_renderer.cpp] [function initCore] [line 202] [info] Requesting draw surface
+[05-06-23 22:17:37.807] [source vulkan_renderer.cpp] [function initCore] [line 206] [info] Selecting physical device
+[05-06-23 22:17:37.811] [source vulkan_renderer.cpp] [function initCore] [line 218] [info] Creating Vulkan device
+[05-06-23 22:17:37.866] [source vulkan_renderer.cpp] [function initCore] [line 222] [info] Saving devices
+[05-06-23 22:17:37.866] [source vulkan_renderer.cpp] [function Init] [line 23] [info] Creating swapchain
+[05-06-23 22:17:37.866] [source vulkan_renderer.cpp] [function createSwapchain] [line 236] [info] Creating swapchain builder and swapchain
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createSwapchain] [line 246] [info] Storing swapchain and images
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function Init] [line 26] [info] Creating commands
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function CommandPoolCreateInfo] [line 8] [info] Creating command pool info
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createCommands] [line 256] [info] Creating command pool
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function CommandBufferAllocateInfo] [line 18] [info] Creating command buffer info
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createCommands] [line 260] [info] Creating command buffer
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function Init] [line 29] [info] Creating render pass
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createDefaultRenderPass] [line 266] [info] Creating color attachment
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createDefaultRenderPass] [line 279] [info] Creating color attachment reference
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createDefaultRenderPass] [line 286] [info] Creating subpass
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createDefaultRenderPass] [line 294] [info] Creating render pass info
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createDefaultRenderPass] [line 301] [info] Creating render pass
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function Init] [line 32] [info] Creating framebuffers
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createFramebuffers] [line 307] [info] Creating framebuffer info
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createFramebuffers] [line 315] [info] Resizing swapchain
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createFramebuffers] [line 321] [info] Creating framebuffer 0
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createFramebuffers] [line 321] [info] Creating framebuffer 1
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createFramebuffers] [line 321] [info] Creating framebuffer 2
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function Init] [line 35] [info] Creating sync structures
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createSyncStructures] [line 329] [info] Creating fence info
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createSyncStructures] [line 333] [info] Creating fence
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createSyncStructures] [line 336] [info] Creating semaphores
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function Init] [line 38] [info] Creating pipelines
+[05-06-23 22:17:37.873] [source vulkan_utilities.cpp] [function LoadShaderModule] [line 9] [info] Loading shader file: shaders/triangle.frag.spv
+[05-06-23 22:17:37.873] [source vulkan_utilities.cpp] [function LoadShaderModule] [line 38] [info] Shader successfully loaded: shaders/triangle.frag.spv
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createPipelines] [line 347] [info] Successfully loaded triangle fragment shader module
+[05-06-23 22:17:37.873] [source vulkan_utilities.cpp] [function LoadShaderModule] [line 9] [info] Loading shader file: shaders/triangle.vert.spv
+[05-06-23 22:17:37.873] [source vulkan_utilities.cpp] [function LoadShaderModule] [line 38] [info] Shader successfully loaded: shaders/triangle.vert.spv
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createPipelines] [line 353] [info] Successfully loaded triangle vertex shader module
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createPipelines] [line 356] [info] Creating pipeline layout info
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineLayoutCreateInfo] [line 107] [info] Creating pipeline layout info
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createPipelines] [line 364] [info] Creating pipeline builder
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineShaderStageCreateInfo] [line 29] [info] Creating pipeline shader stage info
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineShaderStageCreateInfo] [line 29] [info] Creating pipeline shader stage info
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineVertexInputStateCreateInfo] [line 40] [info] Creating pipeline vertex input state info
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineInputAssemblyStateCreateInfo] [line 52] [info] Creating pipeline input assembly state info
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createPipelines] [line 375] [info] Building viewport
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineRasterizationStateCreateInfo] [line 62] [info] Creating pipeline rasterization state info
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineMultisampleStateCreateInfo] [line 82] [info] Creating pipeline multisampling state info
+[05-06-23 22:17:37.873] [source vulkan_initializers.cpp] [function PipelineColorBlendAttachmentState] [line 97] [info] Creating pipeline color blend attachment state
+[05-06-23 22:17:37.873] [source vulkan_renderer.cpp] [function createPipelines] [line 397] [info] Building pipeline
+[05-06-23 22:17:37.873] [source vulkan_pipeline_builder.cpp] [function BuildPipeline] [line 8] [info] Creating pipeline viewport state info
+[05-06-23 22:17:37.873] [source vulkan_pipeline_builder.cpp] [function BuildPipeline] [line 15] [info] Creating pipeline color blend state info
+[05-06-23 22:17:37.873] [source vulkan_pipeline_builder.cpp] [function BuildPipeline] [line 22] [info] Creating graphics pipeline info
+[05-06-23 22:17:37.873] [source vulkan_pipeline_builder.cpp] [function BuildPipeline] [line 39] [info] Creating graphics pipeline
+[05-06-23 22:17:37.874] [source vulkan_renderer.cpp] [function createPipelines] [line 400] [info] Destroying shader modules
+[05-06-23 22:17:37.874] [source entry_point.h] [function SDL_main] [line 30] [info] Running game
+[05-06-23 22:17:48.909] [source game.cpp] [function Run] [line 30] [info] Closing window
+[05-06-23 22:17:48.909] [source entry_point.h] [function SDL_main] [line 34] [info] Deleting game
+[05-06-23 22:17:48.909] [source game.cpp] [function shutdownServices] [line 83] [info] Shutting down services
+[05-06-23 22:17:48.909] [source service_locator.h] [function ShutdownServices] [line 56] [info] Shutting down servives
+[05-06-23 22:17:48.909] [source service_locator.h] [function shutdownRenderer] [line 77] [info] Shutting down renderer
+[05-06-23 22:17:48.909] [source vulkan_renderer.cpp] [function Shutdown] [line 46] [info] Destroying pipeline
+[05-06-23 22:17:48.909] [source vulkan_renderer.cpp] [function Shutdown] [line 49] [info] Destroying pipeline layout
+[05-06-23 22:17:48.909] [source vulkan_renderer.cpp] [function Shutdown] [line 52] [info] Destroying synchronization objects
+[05-06-23 22:17:48.909] [source vulkan_renderer.cpp] [function Shutdown] [line 57] [info] Destroying framebuffers
+[05-06-23 22:17:48.909] [source vulkan_renderer.cpp] [function Shutdown] [line 63] [info] Destroying render pass
+[05-06-23 22:17:48.909] [source vulkan_renderer.cpp] [function Shutdown] [line 66] [info] Destroying command pool
+[05-06-23 22:17:48.910] [source vulkan_renderer.cpp] [function Shutdown] [line 69] [info] Destroying swapchain
+[05-06-23 22:17:48.910] [source vulkan_renderer.cpp] [function Shutdown] [line 72] [info] Destroying image views
+[05-06-23 22:17:48.910] [source vulkan_renderer.cpp] [function Shutdown] [line 78] [info] Destroying device
+[05-06-23 22:17:48.927] [source vulkan_renderer.cpp] [function Shutdown] [line 81] [info] Destroying surface
+[05-06-23 22:17:48.927] [source vulkan_renderer.cpp] [function Shutdown] [line 84] [info] Destroying debug messenger
+[05-06-23 22:17:48.927] [source vulkan_renderer.cpp] [function Shutdown] [line 87] [info] Destroying instance
+[05-06-23 22:17:48.930] [source service_locator.h] [function shutDownInputManager] [line 87] [info] Shutting down input manager
+[05-06-23 22:17:48.930] [source input_manager.cpp] [function ~InputManager] [line 23] [info] Shutting down input manager
+[05-06-23 22:17:48.930] [source input_manager.cpp] [function saveKeybinds] [line 530] [info] Keybinds saved to keybinds/keybinds_1.json
+[05-06-23 22:17:48.942] [source service_locator.h] [function shutdownWindow] [line 70] [info] Shutting down window
+[05-06-23 22:17:48.942] [source logger.h] [function shutDownLogger] [line 44] [info] Shutting down logger

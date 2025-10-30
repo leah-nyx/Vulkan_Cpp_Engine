@@ -1,0 +1,103 @@
+/**
+ * @defgroup rendering Rendering
+ * @ingroup template_engine
+ * @brief Rendering functions
+ *
+ * @details This module contains all the necessary functions to load and render objects.
+ * Currently, only Vulkan is used as a rendering API, but OpenGL or DirectX support could be added in the future.
+ * There are currently no plans to do so, but it is possible.
+ * 
+ * @defgroup buffer Buffer
+ * @ingroup rendering
+ * @brief Buffer functions
+ *
+ * @details This module contains the VertexBuffer and IndexBuffer classes and their derived classes.
+ * These classes are used to store vertex and index data in a buffer and upload it to the GPU.
+ *
+ * @defgroup vulkan_vertex_buffer Vulkan Vertex Buffer
+ * @ingroup buffer
+ * @brief Vulkan Vertex Buffer functions
+ *
+ * @details This module contains the VulkanVertexBuffer class, which is a concrete implementation of the VertexBuffer class.
+ * It is used to store vertex data in a buffer and upload it to the GPU using Vulkan.
+ *
+ * @defgroup vulkan_index_buffer Vulkan Index Buffer
+ * @ingroup buffer
+ * @brief Vulkan Index Buffer functions
+ *  
+ * @details This module contains the VulkanIndexBuffer class, which is a concrete implementation of the IndexBuffer class.
+ * It is used to store index data in a buffer and upload it to the GPU using Vulkan.
+ *
+ * @defgroup vulkan_buffer Vulkan Buffer
+ * @ingroup buffer
+ * @brief Vulkan Buffer functions
+ *
+ * @details This module contains the VulkanBuffer struct, which is used to upload data to the GPU using Vulkan.
+ *
+ * @defgroup renderer Renderer
+ * @ingroup rendering
+ * @brief Renderer functions
+ *
+ * @details This module contains the Renderer virtual class and its derived classes.
+ * These classes can be used to render objects using a specific rendering API.
+ *
+ * @defgroup vulkan_renderer Vulkan Renderer
+ * @ingroup renderer
+ * @brief Vulkan Renderer functions
+ *
+ * @details This module contains the VulkanRenderer class, which is a concrete implementation of the Renderer class.
+ * It is used to render objects using Vulkan.
+ *
+ * @details This module contains various structs and enums used by the rendering module.
+ *
+ * @defgroup vulkan_initializers Vulkan Initializers
+ * @ingroup vulkan_renderer
+ * @brief Various initializers used by the VulkanRenderer class
+ *
+ * @details This module contains various initializers used by the VulkanRenderer class.
+ * These initializers are used to initialize Vulkan objects.
+ *
+ * @defgroup vulkan_memory_allocator Vulkan Memory Allocator
+ * @ingroup vulkan_renderer
+ * @brief Vulkan Memory Allocator functions
+ *
+ * @details This module contains the VulkanMemoryAllocator class, which is used to allocate memory on the GPU using Vulkan.
+ *
+ * @defgroup vulkan_utils Vulkan Utils
+ * @ingroup vulkan_renderer
+ * @brief Various utilities used by the VulkanRenderer class
+ *
+ * @details This module contains various utilities used by the VulkanRenderer class.
+ *
+ * @defgroup vulkan_pipeline_builder Vulkan Pipeline Builder
+ * @ingroup vulkan_renderer
+ * @brief Vulkan Pipeline Builder functions
+ *
+ * @details This module contains the VulkanPipelineBuilder class, which is used to build Vulkan pipelines.
+ *
+ * @defgroup shader Shader
+ * @ingroup rendering
+ * @brief Shader functions
+ *
+ * @details This module contains the Shader virtual class and its derived classes.
+ * These classes can be used to load and use shaders using a specific rendering API.
+ *
+ * @defgroup vulkan_shader Vulkan Shader
+ * @ingroup shader
+ * @brief Vulkan Shader functions
+ *
+ * @details This module contains the VulkanShader class, which is a concrete implementation of the Shader class.
+ * It is used to load and use shaders using Vulkan.
+ *
+ * @defgroup shader_code Shader Code
+ * @ingroup shader
+ * @brief Actual shader code
+ *
+ * @details This module contains the actual shader code.
+ * It contains the vertex, fragment and compute shaders that are used by the VulkanShader class.
+ * These shaders are written in GLSL, and are separate from the C++ code.
+ *
+ * @defgroup renderer_types Renderer Types
+ * @ingroup rendering
+ * @brief Various types used by the rendering module
+ */

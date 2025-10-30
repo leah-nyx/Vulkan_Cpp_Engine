@@ -1,0 +1,26 @@
+{
+    "name": "Default",
+    "pitch_up":
+    [
+        {
+            "bindNum": 0,
+            "keys": [
+                "A"
+            ],
+            "mouseButtons": [],
+            "mouseValues": [],
+            "gamepadButtons": [],
+            "gamepadAxes": []
+        },
+        {
+            "bindNum": 1,
+            "keys": [
+                "D"
+            ],
+            "mouseButtons": [],
+            "mouseValues": [],
+            "gamepadButtons": [],
+            "gamepadAxes": []
+        }
+    ]
+}

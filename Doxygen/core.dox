@@ -1,0 +1,24 @@
+/**
+ * @defgroup core Core
+ * @ingroup template_engine
+ * @brief Core functionality of the template engine.
+ *
+ * @details The core module contains the core functionality of the template engine.
+ * This includes the main game loop and the core game classes.
+ *
+ * @defgroup game Game
+ * @ingroup core
+ * @brief The game class.
+ *
+ * @details The game class is the main class of the template engine.
+ * It contains the main game loop and the main game objects.
+ * It is a virtual class, but the template engine provides a default implementation called @ref TemplateGame.
+ *
+ * @defgroup template_game TemplateGame
+ * @ingroup game
+ * @brief The default implementation of the game class.
+ *
+ * @details The template game class is the default implementation of the game class.
+ * It contains the main game loop and the main game objects.
+ * This is a cross platform implementation that can be used as a starting point for your game.
+ */

@@ -1,0 +1,9 @@
+/**
+ * @defgroup sound Sound
+ * @ingroup template_engine
+ * @brief Sound management module.
+ *
+ * @details This module is responsible for managing sound effects and music.
+ *
+ * @note This module is not implemented yet, as the template engine is still in development.
+ */

@@ -1,0 +1,28 @@
+/**
+ * @defgroup util Utility
+ * @ingroup template_engine
+ * @brief Utility functions
+ *
+ * @details This module contains utility functions used by the template engine.
+ * This includes functions for logging, settings management, and service location.
+ *
+ * @defgroup logging Logging
+ * @ingroup util
+ * @brief Logging functions
+ *
+ * @details This module contains the Logger class, which uses the spdlog library to log messages.
+ *
+ * @defgroup settings Settings
+ * @ingroup util
+ * @brief Settings management
+ *
+ * @details This module contains the Settings class, which is used to manage settings for the template engine.
+ * It includes functions for loading, saving, getting, and setting settings.
+ *
+ * @defgroup service_location Service location
+ * @ingroup util
+ * @brief Service location
+ *
+ * @details This module contains the ServiceLocator class, which is used to locate services.
+ * It includes functions for registering and getting services.
+ */

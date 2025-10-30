@@ -1,0 +1,9 @@
+/**
+ * @defgroup ui User Interface
+ * @ingroup template_engine
+ * @brief Functions related to the user interface.
+ *
+ * @details This module contains functions related to the user interface.
+ *
+ * @note This module is not implemented yet, as the template engine is still in development.
+ */

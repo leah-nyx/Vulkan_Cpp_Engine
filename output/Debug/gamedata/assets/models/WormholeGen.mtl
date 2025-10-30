@@ -1,0 +1,35 @@
+# Blender 3.4.1 MTL File: 'WormholeGen.blend'
+# www.blender.org
+
+newmtl Material.003
+Ka 1.000000 1.000000 1.000000
+Kd 0.332452 0.000000 0.006512
+Ks 0.000000 0.000000 0.000000
+Ke 0.332452 0.000000 0.006512
+Ni 1.450000
+d 1.000000
+illum 1
+map_Ns Dirt_Stains_5.png
+map_refl Dirt_Stains_5.png
+
+newmtl Material.005
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Ns Dirt_Stains_4.png
+map_refl Dirt_Stains_5.png
+
+newmtl Material.006
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.099346 0.000000 0.673843
+Ni 1.450000
+d 1.000000
+illum 1
+map_Ns Drit_Cracks_3.png
+map_refl Drit_Cracks_2.png

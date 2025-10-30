@@ -1,0 +1,30 @@
+/**
+ * @page credits Credits
+ *
+ * @section authors Authors
+ *
+ * The Template Engine was created by RomketBoi, appleberry, and <i>don't know which username to use</i>.
+ *
+ * @section libraries Libraries
+ *
+ * The Template Engine uses the following libraries:
+ * - [concurrentqueue](https://github.com/cameron314/concurrentqueue)
+ * - [glm](https://github.com/g-truc/glm)
+ * - [rapidjson](https://github.com/Tencent/rapidjson)
+ * - [SDL](https://github.com/libsdl-org/SDL)
+ * - [spdlog](https://github.com/gabime/spdlog)
+ * - [stb](https://github.com/nothings/stb)
+ * - [tinyobjloader](https://github.com/tinyobjloader/tinyobjloader)
+ * - [vk-bootstrap](https://github.com/charles-lunarg/vk-bootstrap)
+ * - [Vulkan Memory Allocator](https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator)
+ *
+ * As well as the Vulkan SDK and the Vulkan Validation Layers.
+ *
+ * @section other_contributors Other Contributors
+ *
+ * These people are not directly involved in the development of the Template Engine, but have contributed to Nova's Edge in some way, and therefore deserve credit.
+ * - Dolger
+ * - loveboeing
+ * - <i>need to add person but not sure how they want to be credited</i>
+ * - Luchie
+ */

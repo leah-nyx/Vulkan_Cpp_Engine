@@ -1,0 +1,29 @@
+{
+    "keybindsFolder": "keybinds",
+    "keybindsFileBaseName": "keybinds_",
+    "keybindsFileExtension": ".json",
+    "joystickDeadzone": 500,
+
+    "logsFolder": "logs",
+    "logsFileBaseName": "",
+    "logsFileFormat": "%Y-%m-%d_%H-%M-%S",
+    "logsFileExtension": ".log",
+    "loggerName": "Logger",
+    "loggerPattern": "[%d-%m-%C %H:%M:%S.%e] [%s:%#] [thread %t] [%^%l%$] %v",
+    "maxLogFiles": 5,
+    "maxLogFileSize": 10485760,
+    "maxLogFileSizeRef": "10 MB",
+
+    "windowWidth": 1920,
+    "windowHeight": 1080,
+    "windowName": " Window",
+
+    "shadersFolder": "shaders",
+
+    "assetsFolder": "assets",
+    "texturesFolder": "textures",
+
+    "fov": 90.0,
+    "frameTime": 0.0,
+    "msaa": 8
+}

@@ -1,0 +1,51 @@
+{
+    "name": "Default",
+    "player_one_up": [
+        {
+            "bindNum": 0,
+            "keys": [
+                "W"
+            ],
+            "mouseButtons": [],
+            "mouseValues": [],
+            "gamepadButtons": [],
+            "gamepadAxes": []
+        }
+    ],
+    "player_one_down": [
+        {
+            "bindNum": 0,
+            "keys": [
+                "S"
+            ],
+            "mouseButtons": [],
+            "mouseValues": [],
+            "gamepadButtons": [],
+            "gamepadAxes": []
+        }
+    ],
+    "player_two_up": [
+        {
+            "bindNum": 0,
+            "keys": [
+                "Up"
+            ],
+            "mouseButtons": [],
+            "mouseValues": [],
+            "gamepadButtons": [],
+            "gamepadAxes": []
+        }
+    ],
+    "player_two_down": [
+        {
+            "bindNum": 0,
+            "keys": [
+                "Down"
+            ],
+            "mouseButtons": [],
+            "mouseValues": [],
+            "gamepadButtons": [],
+            "gamepadAxes": []
+        }
+    ]
+}

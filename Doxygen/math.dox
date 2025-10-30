@@ -1,0 +1,13 @@
+/**
+ * @defgroup math Math
+ * @ingroup template_engine
+ * @brief Math functions
+ *
+ * @details This module provides various math functions that can be used in your game.
+ *
+ * @defgroup random Random
+ * @ingroup math
+ * @brief Random functions
+ *
+ * @details This module provides methods to generate random numbers.
+ */

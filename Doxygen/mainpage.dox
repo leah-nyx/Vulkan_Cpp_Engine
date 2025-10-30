@@ -1,0 +1,116 @@
+/**
+ * @mainpage Template Engine Documentation
+ *
+ * Welcome to the Template Engine documentation.
+ * This documentation provides a detailed description of the Template Engine API.
+ *
+ * @section intro_sec Introduction
+ *
+ * @subsection inspiration Inspiration
+ *
+ * This project was originally created for the game Nova's Edge.
+ * This game is still under development and is not yet available to the public.\n
+ * You can find more information about Nova's Edge at:
+ *
+ * - [The Official Nova's Edge Discord Server](https://discord.gg/FHcSn4ydwX)
+ * - [The Official Nova's Edge YouTube Channel](https://www.youtube.com/@NovasEdge)
+ * - [The Official Nova's Edge Subreddit](https://www.reddit.com/r/NovasEdge)
+ *
+ * The scope of this project has since expanded to include the development of a game engine.
+ *
+ * @subsection goals Goals
+ *
+ * The goal of this project is to create a powerful, low level, cross platform game engine that is still easy to use and customize.
+ * Many game engines, such as Unity and Unreal Engine, are very high level and abstract away many of the details of the underlying graphics API.
+ * This makes it easy to create games, but it also makes it difficult to customize the engine to fit your needs.
+ * Other options, such as building your own engine from scratch, are very low level and require a lot of work to get started.
+ * The Template Engine aims to be a middle ground between these two extremes.
+ * Originally created for the game Nova's Edge, the Template Engine is designed to provide a similar level of control as building your own engine from scratch, but without the need to write all of the low level code yourself.
+ * This allows you to focus on creating your game instead of writing boilerplate code, while still allowing you to customize the low level aspects if needed.
+ *
+ * @subsection features Features
+ *
+ * The Template Engine is a powerful game development tool that allows you to create high performance games without having to deal with the low level details of the underlying graphics API.
+ * The Template Engine is built on top of the Vulkan API and provides a simple and easy to use interface for creating and managing Vulkan resources.
+ * Despite this, the Template Engine is still a low level API with a focus on performance.
+ * This low level nature allows the Template Engine to be very flexible and allows you to do things that would not be possible with a higher level API.
+ * This documentation provides a detailed description of the Template Engine API and how to use it to allow you to get the most out of the Template Engine.
+ *
+ * @section install_sec Installation
+ *
+ * This section describes how to install the Template Engine.
+ *
+ * @subsection step1 Step 1: Download CMake
+ *
+ * The Template Engine uses CMake to build the project.
+ * CMake is available on the <a href="https://cmake.org/download/">CMake website</a>.
+ * Be sure to download the latest version of CMake.
+ * If you are using Linux, you can install CMake using your package manager.
+ * 
+ * @subsection step2 Step 2: Download the Template Engine
+ * 
+ * The first step is to download the Template Engine.\n
+ * The Template Engine is available on GitHub at https://github.com/RomketBoi/Vulkan_Cpp_Engine.
+ *
+ * @subsection step3 Step 3: Download the required external libraries
+ *
+ * The Template Engine requires several external libraries to function.\n
+ * These libraries are:
+ * - [concurrentqueue](https://github.com/cameron314/concurrentqueue)
+ * - [glm](https://github.com/g-truc/glm)
+ * - [rapidjson](https://github.com/Tencent/rapidjson)
+ * - [SDL](https://github.com/libsdl-org/SDL)
+ * - [spdlog](https://github.com/gabime/spdlog)
+ * - [stb](https://github.com/nothings/stb)
+ * - [tinyobjloader](https://github.com/tinyobjloader/tinyobjloader)
+ * - [vk-bootstrap](https://github.com/charles-lunarg/vk-bootstrap)
+ * - [Vulkan Memory Allocator](https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator) (install to the vma folder)
+ *
+ * Be sure to download the latest version of each library and follow the instructions in their respective README files to install them.
+ *
+ * @subsection step4 Step 4: Download the Vulkan SDK
+ *
+ * The Template Engine requires the Vulkan SDK to function.
+ * The Vulkan SDK is available on the [LunarG website](https://vulkan.lunarg.com/sdk/home).
+ * Be sure to download the latest version of the Vulkan SDK.
+ *
+ * @subsection step5 Step 5: Download the Vulkan Validation Layers
+ *
+ * The Template Engine requires the Vulkan Validation Layers to function.
+ * The Vulkan Validation Layers are available on the [LunarG website](https://vulkan.lunarg.com/sdk/home).
+ * Be sure to download the latest version of the Vulkan Validation Layers.
+ *
+ * @subsection step6 Step 6: Start programming!
+ *
+ * Now that you have installed the Template Engine, you can start modifying the code to create your own game.
+ * The Template Engine is designed to be easy to use and easy to modify.
+ * The next section describes how to get started with the Template Engine.
+ *
+ * @section getting_started Getting Started
+ *
+ * To begin creating your own game, you simply need to modify the physics code in the correct files.
+ * The physics code is located in the following files:
+ * - <b>The Template Engine is still under development and this section will be updated when the physics code is added.</b>
+ *
+ * @subsection examples Examples
+ *
+ * The Template Engine comes with several examples that demonstrate how to use the Template Engine.
+ * These examples are located in the examples folder.
+ * The examples are:
+ * - <b>The Template Engine is still under development and this section will be updated when the examples are added.</b>
+ *
+ * @subsection api_reference API Reference
+ *
+ * You can find the API reference for the Template Engine in the modules section: @link template_engine Modules @endlink
+ *
+ * @section license License
+ *
+ * - <b>The Template Engine is still under development and this section will be updated when the license is added.</b>
+ *
+ * @section contact Contact
+ *
+ * If you have any questions, comments, or concerns pertaining to either the Template Engine or Nova's Edge, you can contact us at:
+ * - [The Official Nova's Edge Discord Server](https://discord.gg/FHcSn4ydwX)
+ * - [The Official Nova's Edge YouTube Channel](https://www.youtube.com/@NovasEdge)
+ * - [The Official Nova's Edge Subreddit](https://www.reddit.com/r/NovasEdge)
+ */
